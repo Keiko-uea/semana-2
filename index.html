@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huevos La Granja - Guayaquil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER SEMÁNTICO -->
+    <header>
+        <h1>Huevos La Granja</h1>
+        <p><strong>¡Huevos frescos todos los días!</strong> Guayaquil - Ecuador</p>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <!-- SECCIÓN PRODUCTOS -->
+        <section id="productos">
+            <h2>Nuestros Productos</h2>
+            
+            <!-- ARTÍCULO PRODUCTO -->
+            <article>
+                <h3>Huevos Frescos Blancos</h3>
+                <p>Los huevos más frescos de Guayaquil, recolectados diariamente de granjas certificadas. <em>Disponibles en 3 tamaños</em>.</p>
+                
+                <!-- IMAGEN MULTIMEDIA -->
+                <img src="assets/img/huevos.jpg" alt="Cajas de huevos frescos blancos" width="400">
+                
+                <!-- VIDEO MULTIMEDIA -->
+                <video controls width="400">
+                    <source src="assets/img/granja.mp4" type="video/mp4">
+                    Tu navegador no soporta video.
+                </video>
+            </article>
+        </section>
+
+        <!-- LISTAS -->
+        <section>
+            <h2>Instrucciones de Compra</h2>
+            
+            <!-- LISTA ORDENADA -->
+            <h3>Pasos para Pedir:</h3>
+            <ol>
+                <li>Selecciona el tipo de huevo</li>
+                <li>Indica la cantidad en docenas</li>
+                <li>Confirma tu pedido antes de las 10am</li>
+            </ol>
+            
+            <!-- LISTA DESORDENADA -->
+            <h3>Beneficios:</h3>
+            <ul>
+                <li>Entrega en 24 horas</li>
+                <li>Descuentos mayoristas</li>
+                <li>Trazabilidad completa</li>
+            </ul>
+        </section>
+
+        <!-- TABLA -->
+        <section>
+            <h2>Precios por Docena</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Precio (USD)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Huevos Blancos</td>
+                        <td>2.50</td>
+                    </tr>
+                    <tr>
+                        <td>Huevos Marrones</td>
+                        <td>3.00</td>
+                    </tr>
+                    <tr>
+                        <td>Huevos Orgánicos</td>
+                        <td>4.50</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- FORMULARIO -->
+        <section id="contacto">
+            <h2>Realiza tu Pedido</h2>
+            <form>
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+                
+                <label for="email">Correo:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+                
+                <input type="submit" value="Enviar Pedido">
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER SEMÁNTICO -->
+    <footer>
+        <p>&copy; 2025 Huevos La Granja - Guayaquil, Ecuador</p>
+        <p><a href="https://github.com/tuusuario/semana-3" target="_blank">Repositorio GitHub</a></p>
+    </footer>
+</body>
+</html>
